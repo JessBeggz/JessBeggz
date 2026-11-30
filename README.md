@@ -8,15 +8,24 @@ Beyond my university coursework, I enjoy expanding my technical knowledge throug
 
 ## 💻 Technical Skills
 
-Programming Languages: Java, Python, SQL, JavaScript
+Languages: Java, Python, SQL, JavaScript
 
-Web Development: HTML, CSS, RESTful APIs, JSON
+Web Development: HTML, CSS, FastAPI, RESTful APIs, JSON
+
+Databases & Backend Services: PostgreSQL, Supabase
 
 Testing: JUnit, pytest
 
 Developer Tools: Git, GitHub, Docker
 
 ## ⚡ Featured Projects
+
+### PartCycle – AI-Assisted Automotive Marketplace | BCHacks 2026
+An AI-assisted automotive parts marketplace that simplifies inventory creation, vehicle valuation, and the buying and selling of used automotive parts to promote affordability and sustainability.
+
+**Technologies:** TypeScript, Next.js, Supabase, PostgreSQL, GLM
+
+[View Repository](https://github.com/IshaanShaffir/Okanagan-Reboot) | [Live Demo](https://okanagan-reboot.vercel.app/)
 
 ### UberAte – Food Delivery Application
 A collaborative food delivery application featuring RESTful APIs, user authentication, role-based access control, and cart and order management.
