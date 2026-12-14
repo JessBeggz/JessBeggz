@@ -1,6 +1,6 @@
 # Hi, I'm Jessie! 👋
 
-I'm a Computer Science student at the University of British Columbia Okanagan and the Treasurer of UBCO Girls in Tech.
+I'm a Computer Science student at the University of British Columbia Okanagan and the Vice President Finance of UBCO Girls in Tech.
 
 I'm passionate about developing practical, user-focused software. Through my coursework and projects, I've gained experience in object-oriented programming, backend development, database systems, and software engineering practices.
 
